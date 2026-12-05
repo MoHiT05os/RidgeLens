@@ -297,9 +297,9 @@ RidgeLens/
 
 | Role | Name | Details |
 | :--- | :--- | :--- |
-| **Author** | **Mohit Kumar Yadav** | B.Tech CSE (AI & ML — B2) · SAP ID: `500122588` |
-| **Author** | **Nysaa Sahni** | B.Tech CSE (AI & ML — B15) · SAP ID: `500124374` |
-| **Mentor** | **Dr. Anil Kumar** | Associate Professor & Cluster Head (AI), School of Computer Science, UPES Dehradun |
+| **Author** | **Mohit Kumar Yadav** | B.Tech CSE (AI & ML) |
+| **Author** | **Nysaa Sahni** | B.Tech CSE (AI & ML) |
+| **Mentor** | **Dr. Anil Kumar** | Associate Professor (AI), School of Computer Science, UPES Dehradun |
 
 <div align="center">
   <sub><b>School of Computer Science · University of Petroleum &amp; Energy Studies (UPES), Dehradun – 248007, Uttarakhand</b></sub>
