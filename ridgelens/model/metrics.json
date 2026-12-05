@@ -1,0 +1,11 @@
+{
+  "overall_accuracy": 86.29,
+  "mean_iou": 0.7229,
+  "per_class_iou": {
+    "Bare Ground": 0.8209,
+    "Low Veg": 0.4719,
+    "Dense Canopy": 0.9613,
+    "Rock": 0.6157,
+    "Agriculture": 0.7448
+  }
+}

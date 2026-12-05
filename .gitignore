@@ -1,0 +1,27 @@
+# Python & Conda artifacts
+**/__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.pytest_cache/
+*.egg-info/
+
+# QGIS / GDAL sidecar XML metadata
+*.aux.xml
+
+# Large local / regeneratable LiDAR point clouds & intermediate binaries
+ridgelens/data/raw/terrain_tile.las
+ridgelens/data/labelled/*.las
+ridgelens/data/processed/*.las
+ridgelens/data/processed/*.npz
+
+# Oversized local presentation / legacy binary drafts
+*.pptx
+SHODH_RidgeLens.doc
+Synopsis Report.docx
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
